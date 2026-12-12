@@ -115,7 +115,8 @@ Trained for 1,000 episodes. Results from `logs/training_log.csv`:
 | 601–800   | 0.17       | 3          |
 | 801–1000  | 0.21       | 3          |
 
-The best score of 24 came at episode 217, and that checkpoint is saved as `best_model.pth`. Performance dropped after episode 600, which is a known instability in DQN training. Next steps are a lower learning rate, a slower target network update and longer training.
+The best score of 24 came at episode 217 and that checkpoint is saved as 'best_model.pth'. Performance dropped after episode 600, which is a known instability in DQN training. Next steps are a lower learning rate, a slower target network update and longer training.
+
 ---
 
 ## ⚙️ Hyperparameters
