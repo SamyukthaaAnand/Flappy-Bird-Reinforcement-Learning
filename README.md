@@ -105,17 +105,17 @@ Generates reward/score curves from the training logs.
 
 ## 📈 Training Progress
 
-The agent's performance improves as the neural network converges over episodes:
+Trained for 1,000 episodes. Results from `logs/training_log.csv`:
 
-| Episodes  | Avg. Score |
-|-----------|------------|
-| ~100      | < 1        |
-| ~500      | ~5–15      |
-| ~2000     | ~50–100    |
-| ~5000+    | 100+       |
+| Episodes  | Avg. Score | Best Score |
+|-----------|------------|------------|
+| 1–200     | 0.06       | 1          |
+| 201–400   | 1.52       | 24         |
+| 401–600   | 1.36       | 20         |
+| 601–800   | 0.17       | 3          |
+| 801–1000  | 0.21       | 3          |
 
-> Results may vary depending on hyperparameter tuning and random seeds.
-
+The best score of 24 came at episode 217, and that checkpoint is saved as `best_model.pth`. Performance dropped after episode 600, which is a known instability in DQN training. Next steps are a lower learning rate, a slower target network update and longer training.
 ---
 
 ## ⚙️ Hyperparameters
